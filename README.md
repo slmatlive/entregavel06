@@ -140,8 +140,6 @@ Não foi possível cadastrar: O preço precisa ser um número válido e não neg
 Não foi possível cadastrar: Já existe um produto com o código 1.
 ```
 
-O arquivo `saida_exemplo.txt` contém a saída completa, inclusive o relatório com total, menor preço, maior preço e média.
-
 ## Como executar os testes
 
 No terminal, dentro da pasta do projeto:
