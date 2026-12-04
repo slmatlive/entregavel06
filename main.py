@@ -5,6 +5,7 @@ from produtos import ProdutoDigital, ProdutoFisico, ProdutoPerecivel
 
 
 def main():
+    """Demonstra cadastro, polimorfismo, ordenação e relatórios da loja."""
     loja = Loja("Loja da Sprint 6")
 
     # Criei 10 produtos para mostrar as classes funcionando.
